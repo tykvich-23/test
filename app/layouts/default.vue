@@ -30,4 +30,10 @@ html, body, #__nuxt {
     box-sizing: border-box;
   }
 }
+
+@media (max-width: 768px) {
+    .app-layout__content {
+      padding: 0 20px;
+    }
+}
 </style>
