@@ -5,5 +5,10 @@ export default defineNuxtConfig({
   css: [
     '~/assets/styles/normalize.scss',
     '~/assets/styles/global.scss'
-  ]
+  ],
+  runtimeConfig: {
+    public: {
+      api: 'https://test-task-api.tapir.ws',
+    }
+  }
 })

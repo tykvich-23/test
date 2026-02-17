@@ -26,7 +26,7 @@ html, body, #__nuxt {
 
   &__content {
     flex: 1 1 auto;
-    padding: 0 60px;
+    padding: 100px 60px;
     box-sizing: border-box;
   }
 }
@@ -34,6 +34,8 @@ html, body, #__nuxt {
 @media (max-width: 768px) {
     .app-layout__content {
       padding: 0 20px;
+      padding-top: 20px;
+      padding-bottom: 40px;
     }
 }
 </style>
