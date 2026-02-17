@@ -1,8 +1,33 @@
 <template>
-    <AppHeader />
-    <slot />
-    <AppFooter />
+  <div class="app-layout">
+    <AppHeader class="app-layout__header" />
+    <div class="app-layout__content">
+      <slot />
+    </div>
+    <AppFooter class="app-layout__footer" />
+  </div>
 </template>
 
-<style lang="scss" scoped>
+<style lang="scss">
+html, body, #__nuxt {
+  height: 100%;
+  margin: 0;
+}
+
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  &__header,
+  &__footer {
+    flex: 0 0 auto;
+  }
+
+  &__content {
+    flex: 1 1 auto;
+    padding: 0 60px;
+    box-sizing: border-box;
+  }
+}
 </style>
