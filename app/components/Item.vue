@@ -1,5 +1,5 @@
 <template>
-  <div class="item">
+  <NuxtLink class="item" to="#">
     <div class="item__image">
       <img :src="item.image" alt="image" />
     </div>
@@ -12,7 +12,10 @@
       </span>
     </div>
     <div class="item__name">{{ item.name }}</div>
-  </div>
+    <div class="item__fav">
+      <img src="~/assets/images/fav.svg" alt="heart" />
+    </div>
+  </NuxtLink>
 </template>
 
 <script setup lang="ts">
@@ -28,6 +31,7 @@ const x2Price = computed(
 
 <style lang="scss" scoped>
 .item {
+  position: relative;
   width: 290px;
   min-height: 256px;
   &__image {
@@ -58,10 +62,16 @@ const x2Price = computed(
     }
   }
 
-  .item__name {
+  &__name {
     font-size: 16px;
     font-weight: 400;
     line-height: 140%;
+  }
+
+  &__fav {
+    position: absolute;
+    top: 10px;
+    right: 10px;
   }
 }
 
@@ -73,6 +83,16 @@ const x2Price = computed(
     &__price {
       flex-direction: column;
       align-items: flex-start;
+    }
+
+    &__fav {
+      top: 4px;
+      right: 4px;
+
+      img {
+        width: 16px;
+        height: 14.5px;
+      }
     }
   }
 }
